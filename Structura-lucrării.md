@@ -45,7 +45,7 @@ o sugestie.
     
 5. Referințe: 1 pag
 
-## Iips & Tricks
+## Tips & Tricks
 
 * O imagine valorează cât o mie de cuvinte
     - plus că ocupă spațiu mult :)
