@@ -1,1 +1,5 @@
-Welcome to the Licenta2019 wiki!
+Aici voi pune informații utile pentru toată lumea.
+
+Utilizați link-urile din dreapta pentru conținut ---> 
+
+
